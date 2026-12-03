@@ -133,6 +133,24 @@
                         </text>
                     </section>
                     <section>
+                        <!-- Indication heart failure extensions -->
+						<extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+                            <extension url="htmlid">
+                                <valueString value="CUD-Heartfailure-ind-dose"/>
+                            </extension>
+                            <extension url="data">
+                                <valueUri value="urn:uuid:43e27a39-4dab-4cda-88ff-364e01b57ce6"/>
+                            </extension>
+                        </extension>
+                        <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+                            <extension url="htmlid">
+                                <valueString value="CUD-Heartfailure-dose"/>
+                            </extension>
+                            <extension url="data">
+                                <valueUri value="urn:uuid:43e27a39-4dab-4cda-88ff-364e01b57ce6#7346263a-5a41-4389-96dc-07e42d5606e5"/>
+                            </extension>
+                        </extension>
+						<!-- Indication hypertension extensions -->
                         <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
                             <extension url="htmlid">
                                 <valueString value="CUD-Hypertension-ind-dose"/>
@@ -149,6 +167,74 @@
                                 <valueUri value="urn:uuid:6029d3ca-1c51-48f4-9a67-6bb3427df6d9#848d966d-8de9-44e5-9159-42bf39823ddf"/>
                             </extension>
                         </extension>
+                        <!-- Indication angina extensions -->
+						<extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+                            <extension url="htmlid">
+                                <valueString value="CUD-Angina-ind-dose"/>
+                            </extension>
+                            <extension url="data">
+                                <valueUri value="urn:uuid:2d2a1bbe-0ecc-45b5-8624-42f36f2fb8ea"/>
+                            </extension>
+                        </extension>
+                        <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+                            <extension url="htmlid">
+                                <valueString value="CUD-Angina-dose"/>
+                            </extension>
+                            <extension url="data">
+                                <valueUri value="urn:uuid:2d2a1bbe-0ecc-45b5-8624-42f36f2fb8ea#d99a6dc3-f053-41c6-a445-b49d7b1e0307"/>
+                            </extension>
+                        </extension>
+						<!-- Indication palpitations extensions -->
+						<extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+                            <extension url="htmlid">
+                                <valueString value="CUD-Palpitations-ind-dose"/>
+                            </extension>
+                            <extension url="data">
+                                <valueUri value="urn:uuid:1ef3f60b-5897-4008-bbe0-5df2495a23f8"/>
+                            </extension>
+                        </extension>
+                        <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+                            <extension url="htmlid">
+                                <valueString value="CUD-Palpitations-dose"/>
+                            </extension>
+                            <extension url="data">
+                                <valueUri value="urn:uuid:1ef3f60b-5897-4008-bbe0-5df2495a23f8#1c891a7d-ac0b-443c-a937-4effde68fe5d"/>
+                            </extension>
+                        </extension>
+						<!-- Indication migraine prophylac extensions -->
+						<extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+                            <extension url="htmlid">
+                                <valueString value="CUD-Migraine-ind-dose"/>
+                            </extension>
+                            <extension url="data">
+                                <valueUri value="urn:uuid:2357ad3c-06db-4ac2-8f6e-048b4df4bf4b"/>
+                            </extension>
+                        </extension>
+                        <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+                            <extension url="htmlid">
+                                <valueString value="CUD-Migraine-dose"/>
+                            </extension>
+                            <extension url="data">
+                                <valueUri value="urn:uuid:2357ad3c-06db-4ac2-8f6e-048b4df4bf4b#68576759-4c7f-433f-aa6d-ed1ea20f9cc9"/>
+                            </extension>
+                        </extension>
+                        <!-- Indication pediatric hypertension extensions -->
+                        <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+                            <extension url="htmlid">
+                                <valueString value="CUD-Hypertension-ped-ind-dose"/>
+                            </extension>
+                            <extension url="data">
+                                <valueUri value="urn:uuid:e519f741-de7b-4ed9-ad58-9dad7fd86c32"/>
+                            </extension>
+                        </extension>
+                        <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+                            <extension url="htmlid">
+                                <valueString value="CUD-Hypertension-dose"/>
+                            </extension>
+                            <extension url="data">
+                                <valueUri value="urn:uuid:e519f741-de7b-4ed9-ad58-9dad7fd86c32#41ff8f22-5f50-438e-9edd-51eabd89f425"/>
+                            </extension>
+                        </extension>
                         <title value="4. CLINICAL PARTICULARS"/>
                         <code>
                             <coding>
@@ -163,15 +249,6 @@
                                 <h2>4. CLINICAL PARTICULARS</h2>
                             </div>
                         </text>
-                        <!--
-                                        <ul>
-                                            <li>Stable, chronic symptomatic heart failure with reduced systolic left ventricular function.</li>
-                                            <li>Hypertension</li>
-                                            <li>Angina pectoris</li>
-                                            <li>Palpitations in the absence of organic heart disease.</li>
-                                            <li>Prophylactic treatment of migraine.</li>
-                                        </ul>
-                        -->
                         <section>
                             <title value="4.1 Therapeutic indications"/>
                             <code>
@@ -186,18 +263,39 @@
                                 <div xmlns="http://www.w3.org/1999/xhtml">
                                     <h3>4.1 Therapeutic indications</h3>
                                     <div>
-                                        <p class="title-u">Adults</p>
+                                        <p class="title-u">Adults</p> <!-- Why "p" and not a h4? -->
                                         <ul>
+                                            <li id="CUD-Heartfailure-ind-dose">Stable, chronic symptomatic heart failure with reduced systolic left ventricular function</li>
                                             <li id="CUD-Hypertension-ind-dose">Hypertension</li>
+                                            <li id="CUD-Angina-ind-dose">Angina pectoris</li>
+                                            <li id="CUD-Palpitations-ind-dose">Palpitations in the absence of organic heart disease</li>
+                                            <li id="CUD-Migraine-ind-dose">Prophylactic treatment of migraine</li>
                                         </ul>
                                     </div>
                                     <div>
-                                        <p class="title-u">Children</p>
+                                        <p class="title-u">Children and adolescents 6-18 years of age</p>
+                                        <p id="CUD-Hypertension-ped-ind-dose">Treatment of hypertension.</p>
                                     </div>
                                 </div>
                             </text>
                             <entry>
+                                <reference value="urn:uuid:43e27a39-4dab-4cda-88ff-364e01b57ce6"/>
+                            </entry>
+                            <entry>
                                 <reference value="urn:uuid:6029d3ca-1c51-48f4-9a67-6bb3427df6d9"/>
+                            </entry>
+                            <entry>
+                                <reference value="urn:uuid:2d2a1bbe-0ecc-45b5-8624-42f36f2fb8ea"/>
+                            </entry>
+                            <entry>
+                                <reference value="urn:uuid:1ef3f60b-5897-4008-bbe0-5df2495a23f8"/>
+                            </entry>
+                            <entry>
+                                <reference value="urn:uuid:2357ad3c-06db-4ac2-8f6e-048b4df4bf4b"/>
+                            </entry>
+                            <!-- Pediatric -->
+                            <entry>
+                                <reference value="urn:uuid:e519f741-de7b-4ed9-ad58-9dad7fd86c32"/>
                             </entry>
                         </section>
                         <section>
@@ -244,68 +342,12 @@
                                         <status value="additional"/>
                                         <div xmlns="http://www.w3.org/1999/xhtml">
                                             <h5>Adults</h5>
+                                            <!-- Complex narrative for heart failure sub-variants, not yet properly structured 
                                             <div>
-                                                <h6>Hypertension</h6>
+                                                <h6>Heart failure</h6> 
                                                 <p>
-                                                    <span id="CUD-Hypertension-dose">50-100 mg once daily.</span>
-                                                    <span>If the desired effect is not achieved with 100 mg, the dose may be combined with other antihypertensive agents,
-                                                        primarily diuretics and dihydropyridine type calcium antagonists, or the dose increased.</span>
-                                                </p>
-                                            </div>
-                                        </div>
-                                    </text>
-                                    <entry>
-                                        <reference value="urn:uuid:6029d3ca-1c51-48f4-9a67-6bb3427df6d9"/>
-                                    </entry>
-                                </section>
-                            </section>
-                        </section>
-                        <!-- TODO Duplicate 4.2 below -->
-                        <!--
-                        <section>
-                            <title value="4.2 Posology and method of administration"/>
-                            <code>
-                                <coding>
-                                    <system value="http://ema.europa.eu/fhir/CodeSystem/200000029659"/>
-                                    <code value="200000029800"/>
-                                    <display value="4.2 Posology and method of administration"/>
-                                </coding>
-                            </code>
-                            <text>
-                                <status value="additional"/>
-                                <div xmlns="http://www.w3.org/1999/xhtml">
-                                    <h3>4.2 Posology and method of administration</h3>
-                                </div>
-                            </text>
-                            <section>
-                                <title value="Posology"/>
-                                <code>
-                                    <coding>
-                                        <system value="http://ema.europa.eu/fhir/CodeSystem/200000029659"/>
-                                        <code value="200000029801"/>
-                                        <display value="Posology"/>
-                                    </coding>
-                                </code>
-                                <text>
-                                    <status value="additional"/>
-                                    <div xmlns="http://www.w3.org/1999/xhtml">
-                                        <h4>Posology</h4>
-                                        <p>The dosage should be tailored to the individual and adjusted so that bradycardia is avoided. The following guidelines apply:</p>
-                                    </div>
-                                </text>
-                                <section>
-                                    <title value="Adults"/>
-                                    <code>
-                                        <coding>
-                                            <system value="http://ema.europa.eu/fhir/CodeSystem/200000029659"/>
-                                            <code value="200000044347"/>
-                                            <display value="Level=H5 SmPC custom subsection"/>
-                                        </coding>
-                                    </code>
-                                    <text>
-                                        <status value="additional"/>
-                                        <div xmlns="http://www.w3.org/1999/xhtml">
-                                            <h5>Adults</h5>
+                                                <span id="CUD-Heartfailure-dose"> 
+                                                
                                             <div>
                                                 <h6>Add-on therapy to ACE-inhibitors, diuretics and possibly digitalis in symptomatic, stable heart failure</h6>
                                                 <p>The patients should have stable, chronic heart failure, without acute failure during the past 6 weeks and an essentially unchanged primary therapy over the past two weeks.</p>
@@ -319,26 +361,62 @@
                                                 <h6>Dosage in patients with stable heart failure in function class III-IV</h6>
                                                 <p>The recommended starting dose is 12.5 mg (half a 25 mg tablet) given once daily. The dose should be tailored to the individual and the patient followed-up carefully during upward dose titration as increasing symptoms of heart failure may occur in some patients. After 1-2 weeks the dose may be increased to 25 mg given once daily. After a further two weeks the dose may then be increased to 50 mg given once daily. In the event of hypotension and/or bradycardia it may be necessary to reduce the dose of other medication or the dose of Medikament. Initial hypotension need not mean that the dose of Medikament cannot be tolerated in chronic treatment, but upward titration of the dose should not take place until the condition has stabilized, and strict monitoring of renal function may be indicated.</p>
                                             </div>
+                                              
+                                                </span>
+                                                </p>
+                                            </div>  -->
                                             <div>
                                                 <h6>Hypertension</h6>
-                                                <p>50-100 mg once daily. If the desired effect is not achieved with 100 mg, the dose may be combined with other antihypertensive agents, primarily diuretics and dihydropyridine type calcium antagonists, or the dose increased.</p>
+                                                <p>
+                                                    <span id="CUD-Hypertension-dose">50-100 mg once daily.</span>
+                                                    <span>If the desired effect is not achieved with 100 mg, the dose may be combined with other antihypertensive agents,
+                                                        primarily diuretics and dihydropyridine type calcium antagonists, or the dose increased.</span>
+                                                </p>
                                             </div>
                                             <div>
                                                 <h6>Angina pectoris</h6>
-                                                <p>100-200 mg once daily. If required the dose may be combined with nitrates or increased.</p>
+                                                <p>
+                                                    <span id="CUD-Angina-dose">100-200 mg once daily.</span>
+                                                    <span>If required the dose may be combined with nitrates or increased.</span>
+                                                </p>
                                             </div>
                                             <div>
                                                 <h6>Palpitations with no organic cause</h6>
-                                                <p>100 mg once daily. The dose may be increased as indicated.</p>
+                                                <p>
+                                                    <span id="CUD-Palpitations-dose">100 mg once daily.</span>
+                                                    <span>The dose may be increased as indicated.</span>
+                                                </p>
                                             </div>
                                             <div>
                                                 <h6>Migraine prophylactic</h6>
-                                                <p>100-200 mg once daily.</p>
+                                                <p>
+                                                    <span id="CUD-Migraine-dose">100-200 mg once daily.</span>
+                                                </p>
                                             </div>
                                         </div>
                                     </text>
+                                    <entry>
+                                        <reference value="urn:uuid:43e27a39-4dab-4cda-88ff-364e01b57ce6"/>
+                                    </entry>
+                                    <entry>
+                                        <reference value="urn:uuid:6029d3ca-1c51-48f4-9a67-6bb3427df6d9"/>
+                                    </entry>
+                                    <entry>
+                                        <reference value="urn:uuid:2d2a1bbe-0ecc-45b5-8624-42f36f2fb8ea"/>
+                                    </entry>
+                                    <entry>
+                                        <reference value="urn:uuid:1ef3f60b-5897-4008-bbe0-5df2495a23f8"/>
+                                    </entry>
+                                    <entry>
+                                        <reference value="urn:uuid:2357ad3c-06db-4ac2-8f6e-048b4df4bf4b"/>
+                                    </entry>
                                 </section>
-                                <section>
+                            </section>
+                        </section>
+                        <!-- TODO Special populations -->
+                        <!--
+                        
+                                 
                                     <title value="Renal impairment"/>
                                     <code>
                                         <coding>
@@ -402,7 +480,7 @@
                                         <status value="additional"/>
                                         <div xmlns="http://www.w3.org/1999/xhtml">
                                             <h5>Paediatric population</h5>
-                                            <p>The recommended initial dosage in hypertensive patients ≥6 years is 0.5 mg/kg Medikament (0,48 mg/kg metoprolol succinate) once daily. The final dose administered in milligrams should be the closest approximation of the calculated dose in mg/kg. In patients not responding to 0.5 mg/kg, the dose can be increased to 1.0 mg/kg  (0,95 mg/kg metoprolol succinate), not exceeding 50 mg (47,5 metoprolol succinate). In patients not responding to 1.0 mg/kg, the dose can be increased to a maximum daily dose of 2.0 mg/kg (1.9 mg/kg metoprolol succinate). Doses above 200 mg (190 mg metoprolol succinate) once daily have not been studied in children and adolescents. Efficacy and safety of use in children &lt; 6 years have not been studied. Therefore, Medikament is not recommended in this age group.</p>
+                                            <p>The recommended initial dosage in hypertensive patients ≥6 years is 0.5 mg/kg Medikament once daily. In patients not responding to 0.5 mg/kg, the dose can be increased to a maximum daily dose of 2.0 mg/kg . Doses above 200 mg once daily have not been studied in children and adolescents. Efficacy and safety of use in children &lt; 6 years have not been studied. Therefore, Medikament is not recommended in this age group.</p>
                                         </div>
                                     </text>
                                 </section>
@@ -1249,6 +1327,166 @@
             </ClinicalUseDefinition>
         </resource>
     </entry>
+<!-- Angina ind/dose -->
+    <entry>
+        <fullUrl value="urn:uuid:6029d3ca-1c51-48f4-9a67-6bb3427df6d9"/>
+        <resource>
+            <ClinicalUseDefinition>
+                <id value="2d2a1bbe-0ecc-45b5-8624-42f36f2fb8ea"/>
+                <extension url="http://hl7.org/fhir/uv/emedicinal-product-info/StructureDefinition/ext-epi-dosage" id="d99a6dc3-f053-41c6-a445-b49d7b1e0307">
+                    <extension url="dosage">
+                        <valueDosage>
+                            <text value="100-200 mg once daily"/>
+                            <timing>
+                                <repeat>
+                                    <frequency value="1"/>
+                                    <period value="1"/>
+                                    <periodUnit value="d"/>
+                                </repeat>
+                            </timing>
+                            <doseAndRate>
+                                <doseRange>
+                                    <low>
+                                        <value value="100"/>
+                                        <system value="http://unitsofmeasure.org"/>
+                                        <code value="mg"/>
+                                    </low>
+                                    <high>
+                                        <value value="200"/>
+                                        <system value="http://unitsofmeasure.org"/>
+                                        <code value="mg"/>
+                                    </high>
+                                </doseRange>
+                            </doseAndRate>
+                        </valueDosage>
+                    </extension>
+                </extension>
+                <type value="indication"/>
+                <indication>
+                    <diseaseSymptomProcedure>
+                        <concept>
+                            <coding>
+                                <system value="http://meddra.org"/>
+                                <code value="10002383"/>
+                                <display value="Angina pectoris"/>
+                            </coding>
+                            <text value="Angina pectoris"/>
+                        </concept>
+                    </diseaseSymptomProcedure>
+                </indication>
+                <population>
+                    <reference value="urn:uuid:f0f6f24a-b3aa-41cf-b9dc-a1b9270f52f8"/>
+                </population>
+            </ClinicalUseDefinition>
+        </resource>
+    </entry>
+<!-- Palpitations ind/dose -->
+    <entry>
+        <fullUrl value="urn:uuid:1ef3f60b-5897-4008-bbe0-5df2495a23f8"/>
+        <resource>
+            <ClinicalUseDefinition>
+                <id value="1ef3f60b-5897-4008-bbe0-5df2495a23f8"/>
+                <extension url="http://hl7.org/fhir/uv/emedicinal-product-info/StructureDefinition/ext-epi-dosage" id="1c891a7d-ac0b-443c-a937-4effde68fe5d">
+                    <extension url="dosage">
+                        <valueDosage>
+                            <text value="100 mg once daily"/>
+                            <timing>
+                                <repeat>
+                                    <frequency value="1"/>
+                                    <period value="1"/>
+                                    <periodUnit value="d"/>
+                                </repeat>
+                            </timing>
+                            <doseAndRate>
+                                <doseRange> <!-- Not a range -->
+                                    <low>
+                                        <value value="100"/>
+                                        <system value="http://unitsofmeasure.org"/>
+                                        <code value="mg"/>
+                                    </low>
+                                    <high>
+                                        <value value="100"/>
+                                        <system value="http://unitsofmeasure.org"/>
+                                        <code value="mg"/>
+                                    </high>
+                                </doseRange>
+                            </doseAndRate>
+                        </valueDosage>
+                    </extension>
+                </extension>
+                <type value="indication"/>
+                <indication>
+                    <diseaseSymptomProcedure>
+                        <concept>
+                            <coding>
+                                <system value="http://meddra.org"/>
+                                <code value="10033557"/>
+                                <display value="Palpitations"/>
+                            </coding>
+                            <text value="Palpitations"/>
+                        </concept>
+                    </diseaseSymptomProcedure>
+                </indication>
+                <population>
+                    <reference value="urn:uuid:f0f6f24a-b3aa-41cf-b9dc-a1b9270f52f8"/>
+                </population>
+            </ClinicalUseDefinition>
+        </resource>
+    </entry>
+<!-- Migraine ind/dose -->
+    <entry>
+        <fullUrl value="urn:uuid:2357ad3c-06db-4ac2-8f6e-048b4df4bf4b"/>
+        <resource>
+            <ClinicalUseDefinition>
+                <id value="2357ad3c-06db-4ac2-8f6e-048b4df4bf4b"/>
+                <extension url="http://hl7.org/fhir/uv/emedicinal-product-info/StructureDefinition/ext-epi-dosage" id="68576759-4c7f-433f-aa6d-ed1ea20f9cc9">
+                    <extension url="dosage">
+                        <valueDosage>
+                            <text value="100-200 mg once daily"/>
+                            <timing>
+                                <repeat>
+                                    <frequency value="1"/>
+                                    <period value="1"/>
+                                    <periodUnit value="d"/>
+                                </repeat>
+                            </timing>
+                            <doseAndRate>
+                                <doseRange>
+                                    <low>
+                                        <value value="100"/>
+                                        <system value="http://unitsofmeasure.org"/>
+                                        <code value="mg"/>
+                                    </low>
+                                    <high>
+                                        <value value="200"/>
+                                        <system value="http://unitsofmeasure.org"/>
+                                        <code value="mg"/>
+                                    </high>
+                                </doseRange>
+                            </doseAndRate>
+                        </valueDosage>
+                    </extension>
+                </extension>
+                <type value="indication"/>
+                <indication>
+                    <diseaseSymptomProcedure>
+                        <concept>
+                            <coding>
+                                <system value="http://meddra.org"/>
+                                <code value="10027599"/>
+                                <display value="Migraine"/>
+                            </coding>
+                            <text value="Migraine"/>
+                        </concept>
+                    </diseaseSymptomProcedure>
+                </indication>
+                <population>
+                    <reference value="urn:uuid:f0f6f24a-b3aa-41cf-b9dc-a1b9270f52f8"/>
+                </population>
+            </ClinicalUseDefinition>
+        </resource>
+    </entry>
+<!-- Adults population -->    
     <entry>
         <fullUrl value="urn:uuid:f0f6f24a-b3aa-41cf-b9dc-a1b9270f52f8"/>
         <resource>
@@ -1272,6 +1510,93 @@
                             <system value="http://unitsofmeasure.org"/>
                             <code value="a"/>
                         </low>
+                    </valueRange>
+                    <exclude value="false"/>
+                </characteristic>
+            </Group>
+        </resource>
+    </entry>
+    <entry>
+        <fullUrl value="urn:uuid:e519f741-de7b-4ed9-ad58-9dad7fd86c32"/>
+        <resource>
+            <ClinicalUseDefinition> <!-- Indication hypertension in children-->
+                <id value="e519f741-de7b-4ed9-ad58-9dad7fd86c32"/>
+                <extension url="http://hl7.org/fhir/uv/emedicinal-product-info/StructureDefinition/ext-epi-dosage" id="41ff8f22-5f50-438e-9edd-51eabd89f425">
+                    <extension url="dosage">
+                        <valueDosage>
+                            <text value="The recommended initial dosage in hypertensive patients ≥6 years is 0.5 mg/kg Medikament once daily. In patients not responding to 0.5 mg/kg, the dose can be increased to a maximum daily dose of 2.0 mg/kg . Doses above 200 mg once daily have not been studied in children and adolescents. Efficacy and safety of use in children &lt; 6 years have not been studied. Therefore, Medikament is not recommended in this age group.</p>"/>
+                            <timing>
+                                <repeat>
+                                    <frequency value="1"/>
+                                    <period value="1"/>
+                                    <periodUnit value="d"/>
+                                </repeat>
+                            </timing>
+                            <doseAndRate>
+                                <doseRange>
+                                    <low>
+                                        <value value="0.5"/>
+                                        <system value="http://unitsofmeasure.org"/>
+                                        <code value="mg/kg"/> <!-- OK with the unit "mg/kg"?-->
+                                    </low>
+                                    <high>
+                                        <value value="2.0"/>
+                                        <system value="http://unitsofmeasure.org"/>
+                                        <code value="mg/kg"/>
+                                    </high>
+                                </doseRange>
+                            </doseAndRate>
+                        </valueDosage>
+                    </extension>
+                </extension>
+                <type value="indication"/>
+                <indication>
+                    <diseaseSymptomProcedure>
+                        <concept>
+                            <coding>
+                                <system value="http://meddra.org"/>
+                                <code value="10020772"/>
+                                <display value="Hypertension"/>
+                            </coding>
+                            <text value="Hypertension"/>
+                        </concept>
+                    </diseaseSymptomProcedure>
+                </indication>
+                <population>
+                    <reference value="urn:uuid:b32e5d9e-faab-4229-89db-643c3d018308"/>
+                </population>
+            </ClinicalUseDefinition>
+        </resource>
+    </entry>
+    <entry>
+        <fullUrl value="urn:uuid:b32e5d9e-faab-4229-89db-643c3d018308"/>
+        <resource>
+            <Group>
+                <id value="b32e5d9e-faab-4229-89db-643c3d018308"/>
+                <type value="person"/>
+                <membership value="definitional"/>
+                <name value="Children"/>
+                <characteristic>
+                    <code>
+                        <coding>
+                            <system value="http://snomed.info/sct"/>
+                            <code value="424144002"/>
+                            <display value="Current chronological age"/>
+                        </coding>
+                    </code>
+                    <valueRange>
+                        <low>
+                            <value value="6"/>
+                            <unit value="years"/>
+                            <system value="http://unitsofmeasure.org"/>
+                            <code value="a"/>
+                        </low>
+						<high>
+                            <value value="18"/> <!-- Or 17.99? -->
+                            <unit value="years"/>
+                            <system value="http://unitsofmeasure.org"/>
+                            <code value="a"/>
+                        </high>
                     </valueRange>
                     <exclude value="false"/>
                 </characteristic>
