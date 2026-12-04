@@ -413,10 +413,8 @@
                                 </section>
                             </section>
                         </section>
-                        <!-- TODO Special populations -->
-                        <!--
-                        
-                                 
+                        <!-- TODO Special populations. Only peadiatric coded at this point, unclear how the other should be coded.  -->
+                                
                                     <title value="Renal impairment"/>
                                     <code>
                                         <coding>
@@ -428,7 +426,7 @@
                                     <text>
                                         <status value="additional"/>
                                         <div xmlns="http://www.w3.org/1999/xhtml">
-                                            <h5>Renal impairment</h5>
+                                            <h5>Renal impairment</h5> <!-- The information concerns all indications - the text should linked to all indications in background (maybe with a simplified UX connection) -->
                                             <p>The elimination rate is only slightly influenced by renal function and dose adjustment is therefore not indicated in renal impairment.</p>
                                         </div>
                                     </text>
@@ -445,7 +443,7 @@
                                     <text>
                                         <status value="additional"/>
                                         <div xmlns="http://www.w3.org/1999/xhtml">
-                                            <h5>Hepatic impairment</h5>
+                                            <h5>Hepatic impairment</h5> <!-- Similar to renal impairment but with severe liver insufficiency a dose reduction could be necessary. How to code this properly?-->
                                             <p>Metoprolol may normally be given in the same dose to patients with liver cirrhosis as to patients with normal liver function. A reduction in dose should only be considered in the presence of signs of severely impaired hepatic function (e.g. shunt-operated patients).</p>
                                         </div>
                                     </text>
@@ -462,7 +460,7 @@
                                     <text>
                                         <status value="additional"/>
                                         <div xmlns="http://www.w3.org/1999/xhtml">
-                                            <h5>Elderly</h5>
+                                            <h5>Elderly</h5> <!-- Very simple information that should be linked to all indications -->
                                             <p>No dose adjustment required.</p>
                                         </div>
                                     </text>
@@ -480,8 +478,10 @@
                                         <status value="additional"/>
                                         <div xmlns="http://www.w3.org/1999/xhtml">
                                             <h5>Paediatric population</h5>
-                                            <p>The recommended initial dosage in hypertensive patients ≥6 years is 0.5 mg/kg Medikament once daily. In patients not responding to 0.5 mg/kg, the dose can be increased to a maximum daily dose of 2.0 mg/kg . Doses above 200 mg once daily have not been studied in children and adolescents. Efficacy and safety of use in children &lt; 6 years have not been studied. Therefore, Medikament is not recommended in this age group.</p>
-                                        </div>
+											<span id="CUD-Hypertension-ped-ind-dose">
+                                            <p>The recommended initial dosage in hypertensive patients ≥6 years is 0.5 mg/kg Medikament once daily. In patients not responding to 0.5 mg/kg, the dose can be increased to a maximum daily dose of 2.0 mg/kg. Doses above 200 mg once daily have not been studied in children and adolescents. Efficacy and safety of use in children &lt; 6 years have not been studied. Therefore, Medikament is not recommended in this age group.</p>
+                                            </span> 
+										</div>
                                     </text>
                                 </section>
                             </section>
@@ -497,14 +497,14 @@
                                 <text>
                                     <status value="additional"/>
                                     <div xmlns="http://www.w3.org/1999/xhtml">
-                                        <h4>Method of administration</h4>
+                                        <h4>Method of administration</h4> <!-- Oral adm not stated per se; interval and time of dose is not primary information in this section; divisbility should be coded as well as liquid/food intake-->
                                         <p>Medikament prolonged-release tablets should be given once daily, preferably in the morning.</p>
                                         <p>The prolonged-release tablets are divisible. The tablets should not be chewed or crushed. The tablets should be swallowed with at least half a glass of liquid. Concomitant intake of food does not affect bioavailability.</p>
                                     </div>
                                 </text>
                             </section>
                         </section>
-                        -->
+     
                         <section>
                             <title value="4.3 Contraindications"/>
                             <code>
